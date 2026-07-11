@@ -16,9 +16,16 @@ class Path4D:
     def __init__(self):
         self.points = []
 
-    def build(self, x, y, z, t):
-        pass
+    def __repr__(self):
+        return f"Path4D(n_points={len(self.points)})"
+    
+    def show(self):
+        print(self.points)
 
 
 ###########
-p = Path4D()
+path = Path4D()
+path.generate(3, 1, 2, 4)
+
+print(path)
+print(path.points)
