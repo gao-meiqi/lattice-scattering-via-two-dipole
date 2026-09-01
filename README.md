@@ -6,7 +6,7 @@ It serves as a bridge between theoretical high-energy QCD and intuitive geometri
 
 ---
 
-## 🌌 Physical Background
+## Physical Background
 
 High-energy hadron–hadron scattering remains a challenging problem due to its inherently non-perturbative nature. In the soft scattering regime, where momentum transfer is small, the interaction is dominated by long-distance QCD dynamics.
 
@@ -16,7 +16,7 @@ In this framework, dipoles are modeled as color-neutral quark–antiquark pairs,
 
 ---
 
-## 🔬 Key Physics Idea
+## Key Physics Idea
 
 We focus on high-energy soft scattering processes by studying:
 
@@ -32,7 +32,7 @@ This approach allows us to:
 
 ---
 
-## 🌱 Main Results
+## Main Results
 
 This line of study provides:
 
@@ -44,7 +44,7 @@ In particular, angular dependence in dipole configurations encodes rich informat
 
 ---
 
-## 🎨 Visualization Goal
+## Visualization Goal
 
 The goal of this project is not only analytical, but also **intuitive and visual**:
 
@@ -52,6 +52,9 @@ Using interactive simulations, we try to visualize:
 
 - Time evolution of scattering-like processes
 - Dipole configurations in the transverse plane
+
+## where is spin??
+To be continued.
 
 
 
